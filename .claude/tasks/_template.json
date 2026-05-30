@@ -1,0 +1,88 @@
+{
+  "slug": "",
+  "title": "",
+  "created": "",
+  "updated": "",
+  "currentMode": "research",
+  "status": "active",
+  "scope": {
+    "objective": "",
+    "deliverables": [],
+    "successCriteria": [],
+    "constraints": [],
+    "outOfScope": [],
+    "context": "",
+    "deadline": ""
+  },
+  "modes": {
+    "research": {
+      "status": "in_progress",
+      "notes": "",
+      "steps": [
+        { "id": "define-problem", "label": "Define the problem/question", "done": false },
+        { "id": "gather-context", "label": "Gather existing context & prior work", "done": false },
+        { "id": "explore", "label": "Explore relevant code/docs/web", "done": false },
+        { "id": "constraints", "label": "Identify constraints & dependencies", "done": false },
+        { "id": "unknowns", "label": "List open questions/unknowns", "done": false },
+        { "id": "summarize", "label": "Summarize findings", "done": false }
+      ]
+    },
+    "planning": {
+      "status": "pending",
+      "notes": "",
+      "steps": [
+        { "id": "objective", "label": "State objective & success criteria", "done": false },
+        { "id": "scope", "label": "Define scope and explicit out-of-scope", "done": false },
+        { "id": "approach", "label": "Choose approach/architecture", "done": false },
+        { "id": "breakdown", "label": "Break work into tasks", "done": false },
+        { "id": "risks", "label": "Identify risks & mitigations", "done": false },
+        { "id": "confirm", "label": "Confirm the plan with the user", "done": false }
+      ]
+    },
+    "construction": {
+      "status": "pending",
+      "notes": "",
+      "steps": [
+        { "id": "scaffold", "label": "Set up structure/scaffolding", "done": false },
+        { "id": "deps", "label": "Add & configure dependencies", "done": false },
+        { "id": "env", "label": "Prepare environment/tooling", "done": false },
+        { "id": "stubs", "label": "Create stubs/interfaces", "done": false },
+        { "id": "baseline", "label": "Verify a clean baseline builds/runs", "done": false }
+      ]
+    },
+    "coding": {
+      "status": "pending",
+      "notes": "",
+      "steps": [
+        { "id": "implement", "label": "Implement each planned task", "done": false },
+        { "id": "conventions", "label": "Follow existing project conventions", "done": false },
+        { "id": "tests", "label": "Write/extend tests alongside", "done": false },
+        { "id": "in-scope", "label": "Keep changes scoped to the plan", "done": false },
+        { "id": "checkoff", "label": "Check off each task as completed", "done": false }
+      ]
+    },
+    "review": {
+      "status": "pending",
+      "notes": "",
+      "steps": [
+        { "id": "tests-lint", "label": "Run tests & linters", "done": false },
+        { "id": "correctness", "label": "Review for correctness & edge cases", "done": false },
+        { "id": "criteria", "label": "Verify against success criteria", "done": false },
+        { "id": "findings", "label": "Address findings", "done": false },
+        { "id": "regressions", "label": "Confirm no regressions", "done": false }
+      ]
+    },
+    "final": {
+      "status": "pending",
+      "notes": "",
+      "steps": [
+        { "id": "docs", "label": "Update docs/changelog", "done": false },
+        { "id": "cleanup", "label": "Final cleanup", "done": false },
+        { "id": "ship", "label": "Commit & push (only when the user asks)", "done": false },
+        { "id": "deliverables", "label": "Summarize deliverables vs. scope", "done": false },
+        { "id": "retro", "label": "Capture a short retrospective", "done": false }
+      ]
+    }
+  },
+  "driftLog": []
+}
