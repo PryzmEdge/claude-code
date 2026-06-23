@@ -1,0 +1,15 @@
+{
+  "name": "Weekly Dividend Tracker",
+  "short_name": "Dividends",
+  "description": "Your 52-week dividend portfolio — live quotes, news, dividend dates, and alerts.",
+  "theme_color": "#1C2B2D",
+  "background_color": "#FBFAF6",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
